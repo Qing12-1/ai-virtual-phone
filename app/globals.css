@@ -44,3 +44,15 @@
   --font-size-lg: 17px;  --font-size-xl: 20px;
   --font-size-2xl: 24px; --font-size-3xl: 30px;
 }
+
+
+
+/* 强制适配手机全屏，覆盖原本写死的尺寸 */
+html, body {
+    width: 100vw !important;
+    height: 100vh !important;
+    max-width: 100% !important;
+    max-height: 100% !important;
+    overflow: hidden !important;
+    zoom: 1 !important;
+}
